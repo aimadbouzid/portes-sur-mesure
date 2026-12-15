@@ -1,0 +1,259 @@
+[
+ {
+  "id": "blanche-lisse",
+  "label": "Blanche lisse",
+  "tag": "Intérieur · moderne",
+  "handle": "gauche",
+  "file": "catalogue/blanche-lisse.jpg",
+  "credit": {
+   "author": "User:Mattes",
+   "license": "CC BY 3.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_%E2%80%94_Armenversorgungshaus_St._Martin_%E2%80%94_Zimmert%C3%BCr.jpg"
+  },
+  "gloss": 0.35,
+  "base": "catalogue/blanche-lisse-base.jpg",
+  "relief": "catalogue/blanche-lisse-hauteur.png",
+  "reliefBox": [
+   0.03036,
+   0.44855,
+   0.19286,
+   0.50432
+  ]
+ },
+ {
+  "id": "wenge",
+  "label": "Wengé",
+  "tag": "Intérieur · moderne",
+  "handle": "gauche",
+  "file": "catalogue/wenge.jpg",
+  "credit": {
+   "author": "Ustad abu gosok",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:80s_style_wooden_door_for_confession_IMG20260103183529.jpg"
+  },
+  "gloss": 0.3,
+  "base": "catalogue/wenge-base.jpg",
+  "relief": "catalogue/wenge-hauteur.png",
+  "reliefBox": [
+   0.12143,
+   0.52565,
+   0.30536,
+   0.63091
+  ]
+ },
+ {
+  "id": "losange",
+  "label": "Losanges",
+  "tag": "Intérieur · moulurée",
+  "handle": "gauche",
+  "file": "catalogue/losange.jpg",
+  "credit": {
+   "author": "Kompositordnung",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Zimmert%C3%BCr_im_Erdgeschoss.jpg"
+  },
+  "gloss": 0.25,
+  "base": "catalogue/losange-base.jpg",
+  "relief": "catalogue/losange-hauteur.png",
+  "reliefBox": [
+   0.10536,
+   0.51336,
+   0.2125,
+   0.61136
+  ]
+ },
+ {
+  "id": "pin-naturel",
+  "label": "Pin naturel",
+  "tag": "Intérieur · bois",
+  "handle": "gauche",
+  "file": "catalogue/pin-naturel.jpg",
+  "credit": {
+   "author": "Martin Thurnherr",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gerahmt_Holzt%C3%BCr_im_Kloster_Disentis_01.jpg"
+  },
+  "gloss": 0.35,
+  "base": "catalogue/pin-naturel-base.jpg",
+  "relief": "catalogue/pin-naturel-hauteur.png",
+  "reliefBox": [
+   0.06964,
+   0.47234,
+   0.21071,
+   0.5935
+  ]
+ },
+ {
+  "id": "blanche-vitree",
+  "label": "Blanche vitrée",
+  "tag": "Entrée · vitrée",
+  "handle": "droite",
+  "file": "catalogue/blanche-vitree.jpg",
+  "credit": {
+   "author": "Federal Bureau of Investigation",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:EFTA00002068_-_White_door_with_glass_panels_and_a_doormat_on_a_wooden_porch_framed_by_light-colored_siding_and_palm_leaves.jpg"
+  },
+  "gloss": 0.3,
+  "base": "catalogue/blanche-vitree-base.jpg",
+  "relief": "catalogue/blanche-vitree-hauteur.png",
+  "reliefBox": [
+   0.77679,
+   0.50891,
+   0.91607,
+   0.61069
+  ]
+ },
+ {
+  "id": "blanche-entree",
+  "label": "Blanche classique",
+  "tag": "Entrée · panneaux",
+  "handle": "gauche",
+  "file": "catalogue/blanche-entree.jpg",
+  "credit": {
+   "author": "Tim Green from Bradford",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Door_(8611384822).jpg"
+  },
+  "gloss": 0.25,
+  "base": "catalogue/blanche-entree-base.jpg",
+  "relief": "catalogue/blanche-entree-hauteur.png",
+  "reliefBox": [
+   0.46964,
+   0.16551,
+   0.54107,
+   0.26307
+  ]
+ },
+ {
+  "id": "bordeaux",
+  "label": "Bordeaux",
+  "tag": "Entrée · fer forgé",
+  "handle": "droite",
+  "file": "catalogue/bordeaux.jpg",
+  "credit": {
+   "author": "Chabe01",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Porte_Entr%C3%A9e_Maison_3_rue_Neuilly_Fontenay_Bois_1.jpg"
+  },
+  "gloss": 0.4,
+  "base": "catalogue/bordeaux-base.jpg",
+  "relief": "catalogue/bordeaux-hauteur.png",
+  "reliefBox": [
+   0.44821,
+   0.53382,
+   0.54643,
+   0.58213
+  ]
+ },
+ {
+  "id": "art-deco",
+  "label": "Art déco",
+  "tag": "Entrée · fer forgé",
+  "handle": "gauche",
+  "file": "catalogue/art-deco.jpg",
+  "credit": {
+   "author": "CitationNeeded22",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lausanne_-_Avenue_Victor-Ruffy_9_-_Ren%C3%A9_Bonnard_-_Porte_d%27entr%C3%A9e_Art_d%C3%A9co.png"
+  },
+  "gloss": 0.35,
+  "base": "catalogue/art-deco-base.jpg",
+  "relief": "catalogue/art-deco-hauteur.png",
+  "reliefBox": [
+   0.03571,
+   0.56895,
+   0.14107,
+   0.58299
+  ]
+ },
+ {
+  "id": "bleue",
+  "label": "Bleue claire-voie",
+  "tag": "Entrée · lumineuse",
+  "handle": "gauche",
+  "file": "catalogue/bleue.jpg",
+  "credit": {
+   "author": "Afbeelding4",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Front_door_closed_against_the_sun.jpg"
+  },
+  "gloss": 0.25,
+  "base": "catalogue/bleue-base.jpg",
+  "relief": "catalogue/bleue-hauteur.png",
+  "reliefBox": [
+   0.0,
+   0.46311,
+   0.0875,
+   0.49754
+  ]
+ },
+ {
+  "id": "noyer",
+  "label": "Noyer marqueterie",
+  "tag": "Bois · ancienne",
+  "handle": "gauche",
+  "file": "catalogue/noyer.jpg",
+  "credit": {
+   "author": "Ricardalovesmonuments",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Museum_im_Storchen_G%C3%B6ppingen_Zimmert%C3%BCr.jpg"
+  },
+  "gloss": 0.2,
+  "base": "catalogue/noyer-base.jpg",
+  "relief": "catalogue/noyer-hauteur.png",
+  "reliefBox": [
+   0.03571,
+   0.45783,
+   0.30357,
+   0.54116
+  ]
+ },
+ {
+  "id": "chene-sculpte",
+  "label": "Chêne sculpté",
+  "tag": "Bois massif",
+  "handle": "gauche",
+  "file": "catalogue/chene-sculpte.jpg",
+  "credit": {
+   "author": "w_lemay",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Door,_Fourth_Presbyterian_Church,_Michigan_Avenue,_Streeterville,_Chicago,_IL_-_54194742432.jpg"
+  },
+  "gloss": 0.3
+ },
+ {
+  "id": "double-blanche",
+  "label": "Double blanche",
+  "tag": "Entrée · 2 vantaux",
+  "handle": "gauche",
+  "file": "catalogue/double-blanche.jpg",
+  "credit": {
+   "author": "Kızıl",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wooden_door%E2%80%93IMG_7362.jpg"
+  },
+  "gloss": 0.2,
+  "base": "catalogue/double-blanche-base.jpg",
+  "relief": "catalogue/double-blanche-hauteur.png",
+  "reliefBox": [
+   0.50179,
+   0.46762,
+   0.56429,
+   0.50286
+  ]
+ },
+ {
+  "id": "rustique",
+  "label": "Rustique",
+  "tag": "Bois brut",
+  "handle": "gauche",
+  "file": "catalogue/rustique.jpg",
+  "credit": {
+   "author": "Kızıl",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Old_wooden_door%E2%80%93IMG_7216_01.jpg"
+  },
+  "gloss": 0.05
+ }
+]
